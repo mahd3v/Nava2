@@ -38,6 +38,10 @@ class Store(context: Context) {
         }
     }
 
+    fun clearHistory() {
+        prefs.edit().remove("history").apply()
+    }
+
     fun addHistory(song: Song) {
         val list = history()
         list.removeAll { it.id == song.id }

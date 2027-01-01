@@ -12,7 +12,7 @@ import java.net.URL
 
 /** In-app update check against GitHub releases of mahd3v/Nava2. */
 object Updater {
-    const val CURRENT_VERSION = "1.0.0-beta.1"
+    const val CURRENT_VERSION = "1.0.0-beta.2"
     private const val LATEST_API =
         "https://api.github.com/repos/mahd3v/Nava2/releases/latest"
 
